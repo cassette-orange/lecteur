@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bolus</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="tete">
+  <a href="#" id="marque">Bolus</a>
+  <button id="ouvrir-ajout" class="plein" type="button">Ajouter un podcast</button>
+</header>
+
+<main>
+  <div id="biblio">
+    <section id="une" aria-live="polite"><div class="large"><p>Ouverture de la bibliothèque…</p></div></section>
+    <div class="large" id="rayon">
+      <div class="outils">
+        <h2>Bibliothèque</h2>
+        <input id="cherche" type="search" placeholder="Chercher un épisode" aria-label="Chercher un épisode" autocomplete="off">
+        <div id="filtres" class="puces" role="group" aria-label="Type de document"></div>
+      </div>
+      <div id="liste"></div>
+    </div>
+  </div>
+  <div id="fiche" hidden></div>
+</main>
+
+<footer class="large"><p id="place" style="font-weight:600"></p><label style="display:flex;gap:10px;align-items:center;min-height:44px"><input type="checkbox" id="menage">Effacer du téléphone chaque podcast terminé</label>Outil de révision personnel. Avant toute prescription, vérifiez la posologie dans le document d'origine.</footer>
+
+<div id="mini" hidden></div>
+<div id="avis" role="status" aria-live="polite" hidden></div>
+
+<dialog id="ajout" aria-labelledby="ajout-titre"><div id="ajout-corps"></div></dialog>
+<dialog id="lecteur" aria-label="Lecteur"><div id="lecteur-corps"></div></dialog>
+<dialog id="texte" aria-label="Texte du chapitre"><div id="texte-corps"></div></dialog>
+<dialog id="question"><div id="question-corps"></div></dialog>
+<input id="fichier" type="file" accept="audio/*,video/mp4,.m4a,.mp4" multiple hidden>
+<audio id="son" preload="metadata"></audio>
+
+<script src="local.js"></script>
+<script src="parler.js"></script>
+<script src="ecriture.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

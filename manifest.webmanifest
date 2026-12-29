@@ -1,0 +1,25 @@
+{
+ "name": "Bolus",
+ "short_name": "Bolus",
+ "description": "Podcasts médicaux, hors ligne",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffd42e",
+ "theme_color": "#ffd42e",
+ "icons": [
+  {
+   "src": "icone-180.png",
+   "sizes": "180x180",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
